@@ -1,0 +1,17 @@
+body {
+    background: black;
+}
+
+aside {
+    float: left;
+    background: #e4ea11;
+    width: 20%;
+    padding: 2.5%;
+    height: 100vh;
+    color: #fff;
+    border-right: 5px solid #4d4d4d;
+}
+
+h1 {
+    color: yellow;
+}
